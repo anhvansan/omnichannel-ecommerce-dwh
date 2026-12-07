@@ -1,0 +1,36 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+secrets/
+
+# Data files (R4: Never commit real data)
+*.parquet
+*.csv
+
+# dbt artifacts
+dbt_ecom/target/
+dbt_ecom/dbt_packages/
+dbt_ecom/logs/
+target/
+dbt_packages/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+project_backlog_omnichannel_ecommerce.md

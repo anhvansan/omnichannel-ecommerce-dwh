@@ -1,0 +1,41 @@
+[project]
+name = "omnichannel-ecommerce-dwh"
+version = "0.1.0"
+description = "Omnichannel E-commerce Orders Data Warehouse (Shopee + TikTok Shop)"
+requires-python = ">=3.11"
+dependencies = [
+    "google-cloud-bigquery>=3.25.0",
+    "google-cloud-storage>=2.18.0",
+    "pandas>=2.2.0",
+    "pyarrow>=17.0.0",
+    "pyodbc>=5.1.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.6.0",
+    "sqlfluff>=3.1.0",
+    "sqlfluff-templater-dbt>=3.1.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.sqlfluff.core]
+dialect = "bigquery"
+templater = "dbt"
+max_line_length = 100
+
+[tool.sqlfluff.templater.dbt]
+project_dir = "dbt_ecom"
+profiles_dir = "dbt_ecom"
