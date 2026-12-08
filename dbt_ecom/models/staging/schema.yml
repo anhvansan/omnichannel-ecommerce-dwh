@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: stg_shopee_orders
+    description: >
+      Staging model for Shopee order items.
+      Grain: 1 row = 1 order item from the latest sync batch (order_sk + synced_at) via DENSE_RANK().
+      Note for Core layer: 2 hash collisions remain on order_sk (0.010% per ADR-002);
+      fct_orders MUST use ROW_NUMBER() OVER (PARTITION BY order_sk ORDER BY
+      CASE WHEN is_primary_row THEN 0 ELSE 1 END, synced_at DESC, pk_id ASC) = 1.
+    columns:
+      - name: order_item_sk
+        description: "Unique surrogate key at order-item grain."
+        tests:
+          - unique
+          - not_null
+      - name: order_sk
+        description: "Immutable order surrogate key (SHA256 of shopee|user_id|create_time|buyer_total_amount)."
+        tests:
+          - not_null
+      - name: create_time
+        description: "Order creation timestamp (UTC/source)."
+        tests:
+          - not_null
+      - name: synced_at
+        description: "Timestamp of the latest sync batch."
+        tests:
+          - not_null
+
+  - name: stg_tiktok_orders
+    description: >
+      Staging model for TikTok Shop order items.
+      Grain: 1 row = 1 order item from the latest update batch (order_sk + updated_time) via DENSE_RANK().
+      Does not filter row_idx = 1 so sampled orders missing row_idx = 1 are preserved.
+      Note for Core layer: 3 hash collisions remain on order_sk (0.0035% per ADR-002);
+      fct_orders MUST use ROW_NUMBER() OVER (PARTITION BY order_sk ORDER BY
+      row_idx ASC, updated_time DESC, pk_id ASC) = 1.
+    columns:
+      - name: order_item_sk
+        description: "Unique surrogate key at order-item grain."
+        tests:
+          - unique
+          - not_null
+      - name: order_sk
+        description: "Immutable order surrogate key (SHA256 of tiktok|user_id|created_time|total_amount)."
+        tests:
+          - not_null
+      - name: created_time
+        description: "Order creation timestamp."
+        tests:
+          - not_null
+      - name: updated_time
+        description: "Order last update timestamp."
+        tests:
+          - not_null

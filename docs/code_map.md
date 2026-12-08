@@ -16,7 +16,20 @@
 - [src/load/bq_loader.py](file:///d:/omnichannel-ecommerce-dwh/src/load/bq_loader.py) — CLI nạp GCS Parquet vào `ecom_raw` qua BigQuery Batch Load Job (`DAY` partition + clustering + idempotent load).
 - [tests/unit/test_validator.py](file:///d:/omnichannel-ecommerce-dwh/tests/unit/test_validator.py) — Unit tests cho validator, safe timestamp parser và Parquet schema tường minh.
 
+## Epic 2 — Staging & Entity Resolution (`dbt_ecom/`)
+- [dbt_ecom/dbt_project.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/dbt_project.yml) — Cấu hình dự án dbt (`staging`, `intermediate`, `core`, `marts`) và schema routing.
+- [dbt_ecom/profiles.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/profiles.yml) — Kết nối BigQuery (`asia-southeast1`) qua service-account JSON.
+- [dbt_ecom/macros/generate_schema_name.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/macros/generate_schema_name.sql) — Giữ nguyên tên dataset chuẩn (`ecom_staging`, `ecom_core`...).
+- [dbt_ecom/macros/generate_order_sk.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/macros/generate_order_sk.sql) — Macro sinh khóa đơn bất biến SHA256 theo ADR-002.
+- [dbt_ecom/macros/safe_parse_ts.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/macros/safe_parse_ts.sql) — Macro ép kiểu timestamp an toàn (`SAFE_CAST` / `SAFE.PARSE_TIMESTAMP`).
+- [dbt_ecom/models/staging/sources.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/staging/sources.yml) — Khai báo nguồn `ecom_raw` và freshness config.
+- [dbt_ecom/models/staging/stg_shopee_orders.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/staging/stg_shopee_orders.sql) — Staging Shopee: snake_case, `NUMERIC`, `order_sk`, `DENSE_RANK()` dedup theo `synced_at`.
+- [dbt_ecom/models/staging/stg_tiktok_orders.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/staging/stg_tiktok_orders.sql) — Staging TikTok: snake_case, `NUMERIC`, `safe_parse_ts`, `DENSE_RANK()` dedup theo `updated_time` (không lọc `row_idx = 1`).
+- [dbt_ecom/models/staging/schema.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/staging/schema.yml) — Tài liệu Grain, ghi chú `ROW_NUMBER()` cho tầng Core và 10 data tests (`unique`, `not_null`).
+
 ## Tài liệu (`docs/`)
 - [docs/adr/001-architecture.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/001-architecture.md) — ADR-001: Lý do chọn GCS + BigQuery + dbt-bigquery & vai trò Immutable Snapshot.
-- [docs/lessons/epic_01.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_01.md) — Tổng kết kiến thức và bẫy kỹ thuật Epic 1.
-- [docs/progress/task-1.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.1.md), [task-1.2.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.2.md), [task-1.3.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.3.md) — Nhật ký kết quả Acceptance Criteria từng task.
+- [docs/adr/002-entity-resolution-and-dedup.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/002-entity-resolution-and-dedup.md) — ADR-002: Entity Resolution, phân loại cột tiền và chiến lược dedup đa kênh.
+- [docs/data_dictionary.md](file:///d:/omnichannel-ecommerce-dwh/docs/data_dictionary.md) — Data Dictionary phân loại cột tiền cấp đơn vs cấp món cho Shopee & TikTok.
+- [docs/lessons/epic_01.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_01.md), [epic_02.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_02.md) — Tổng kết kiến thức và bẫy kỹ thuật theo từng Epic.
+- [docs/progress/task-1.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.1.md), [task-1.2.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.2.md), [task-1.3.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.3.md), [task-2.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-2.1.md), [task-2.2.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-2.2.md) — Nhật ký kết quả Acceptance Criteria từng task.
