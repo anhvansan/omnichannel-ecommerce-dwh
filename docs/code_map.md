@@ -37,11 +37,19 @@
 - [dbt_ecom/models/core/fct_order_items.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/core/fct_order_items.sql) — Fact cấp món (`incremental` `merge` trên `order_item_sk`, partition theo `order_created_date`).
 - [dbt_ecom/models/core/schema.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/core/schema.yml) — Khai báo Grain và 28 data tests (`unique`, `not_null`, `relationships`) cho tầng Core.
 
+## Epic 4 — Business Marts (`dbt_ecom/models/marts/`)
+- [dbt_ecom/models/marts/mart_fee_breakdown.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/mart_fee_breakdown.sql) — Q1: Bóc tách doanh thu thực nhận, phí sàn Shopee (giữ nguyên `NULL` cho TikTok).
+- [dbt_ecom/models/marts/mart_discount_funding.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/mart_discount_funding.sql) — Q2: So sánh tỷ trọng tài trợ giảm giá Shop vs Sàn.
+- [dbt_ecom/models/marts/mart_sla.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/mart_sla.sql) — Q3: Đo tỷ lệ trễ SLA và thời gian xử lý giao hàng theo kênh & đơn vị vận chuyển.
+- [dbt_ecom/models/marts/mart_cancel_return.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/mart_cancel_return.sql) — Q4: Thống kê tỷ lệ hủy/hoàn, GMV thất thoát và lý do hủy chuẩn hóa.
+- [dbt_ecom/models/marts/schema.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/schema.yml) — Khai báo Grain và 17 data tests cho tầng Marts.
+
 ## Tài liệu (`docs/`)
 - [docs/adr/001-architecture.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/001-architecture.md) — ADR-001: Lý do chọn GCS + BigQuery + dbt-bigquery & vai trò Immutable Snapshot.
 - [docs/adr/002-entity-resolution-and-dedup.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/002-entity-resolution-and-dedup.md) — ADR-002: Entity Resolution, phân loại cột tiền và chiến lược dedup đa kênh.
 - [docs/adr/003-star-schema-and-fanout-prevention.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/003-star-schema-and-fanout-prevention.md) — ADR-003: Star Schema tách `fct_orders` và `fct_order_items` chống Fan-out Trap.
+- [docs/adr/004-asymmetric-channel-metrics.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/004-asymmetric-channel-metrics.md) — ADR-004: Xử lý bất đối xứng dữ liệu 2 sàn (`NULL` vs `0`).
 - [docs/adr/005-incremental-merge-late-arriving.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/005-incremental-merge-late-arriving.md) — ADR-005: Incremental `merge` theo `order_updated_at` xử lý Late-Arriving Updates.
 - [docs/data_dictionary.md](file:///d:/omnichannel-ecommerce-dwh/docs/data_dictionary.md) — Data Dictionary phân loại cột tiền cấp đơn vs cấp món cho Shopee & TikTok.
-- [docs/lessons/epic_01.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_01.md), [epic_02.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_02.md), [epic_03.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_03.md) — Tổng kết kiến thức và bẫy kỹ thuật theo từng Epic.
-- [docs/progress/task-1.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.1.md) .. [task-3.2.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-3.2.md) — Nhật ký kết quả Acceptance Criteria từng task.
+- [docs/lessons/epic_01.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_01.md), [epic_02.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_02.md), [epic_03.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_03.md), [epic_04.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_04.md) — Tổng kết kiến thức và bẫy kỹ thuật theo từng Epic.
+- [docs/progress/task-1.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.1.md) .. [task-4.2.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-4.2.md) — Nhật ký kết quả Acceptance Criteria từng task.

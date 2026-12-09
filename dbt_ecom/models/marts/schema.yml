@@ -1,0 +1,78 @@
+version: 2
+
+models:
+  - name: mart_fee_breakdown
+    description: >
+      Q1 Financial Mart: net revenue and Shopee platform fee breakdown.
+      Grain: 1 row = 1 order_month x channel_code x shop_name.
+      TikTok fee columns and net_payout_amount remain NULL per ADR-004.
+    columns:
+      - name: order_month
+        tests:
+          - not_null
+      - name: channel_code
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['shopee', 'tiktok']
+      - name: shop_name
+        tests:
+          - not_null
+
+  - name: mart_discount_funding
+    description: >
+      Q2 Financial Mart: seller vs platform discount funding share.
+      Grain: 1 row = 1 order_month x channel_code x shop_name.
+    columns:
+      - name: order_month
+        tests:
+          - not_null
+      - name: channel_code
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['shopee', 'tiktok']
+      - name: shop_name
+        tests:
+          - not_null
+
+  - name: mart_sla
+    description: >
+      Q3 Operations Mart: SLA breach rates and avg hours to ship by channel and carrier.
+      Grain: 1 row = 1 order_month x channel_code x shipping_carrier.
+    columns:
+      - name: order_month
+        tests:
+          - not_null
+      - name: channel_code
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['shopee', 'tiktok']
+      - name: shipping_carrier
+        tests:
+          - not_null
+
+  - name: mart_cancel_return
+    description: >
+      Q4 Operations Mart: cancellation/return counts, lost GMV, and normalized reasons.
+      Grain: 1 row = 1 order_month x channel_code x shop_name x unified_order_status x cancel_reason_clean x cancel_by_clean.
+    columns:
+      - name: order_month
+        tests:
+          - not_null
+      - name: channel_code
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['shopee', 'tiktok']
+      - name: unified_order_status
+        tests:
+          - not_null
+      - name: cancel_reason_clean
+        tests:
+          - not_null
