@@ -27,6 +27,12 @@
 - [dbt_ecom/models/staging/stg_tiktok_orders.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/staging/stg_tiktok_orders.sql) — Staging TikTok: snake_case, `NUMERIC`, `safe_parse_ts`, `DENSE_RANK()` dedup theo `updated_time` (không lọc `row_idx = 1`).
 - [dbt_ecom/models/staging/schema.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/staging/schema.yml) — Tài liệu Grain, ghi chú `ROW_NUMBER()` cho tầng Core và 10 data tests (`unique`, `not_null`).
 
+## Epic 3 — Intermediate & Core (`dbt_ecom/seeds/`, `dbt_ecom/models/intermediate/`)
+- [dbt_ecom/seeds/status_mapping.csv](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/seeds/status_mapping.csv) — Bảng seed ánh xạ 15 trạng thái gốc (8 Shopee + 7 TikTok) về 7 `unified_order_status`.
+- [dbt_ecom/models/intermediate/int_order_items_unified.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/intermediate/int_order_items_unified.sql) — Hợp nhất dòng món Shopee + TikTok ở grain `order_item_sk`.
+- [dbt_ecom/models/intermediate/int_orders_unified.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/intermediate/int_orders_unified.sql) — Gom về 1 dòng/đơn (`order_sk`) bằng `ROW_NUMBER()`, tổng hợp số lượng món, giữ nguyên `NULL` phí TikTok, map `unified_order_status` và tính SLA.
+- [dbt_ecom/models/intermediate/schema.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/intermediate/schema.yml) — Khai báo Grain và 12 data tests (`unique`, `not_null`, `accepted_values`, `relationships`).
+
 ## Tài liệu (`docs/`)
 - [docs/adr/001-architecture.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/001-architecture.md) — ADR-001: Lý do chọn GCS + BigQuery + dbt-bigquery & vai trò Immutable Snapshot.
 - [docs/adr/002-entity-resolution-and-dedup.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/002-entity-resolution-and-dedup.md) — ADR-002: Entity Resolution, phân loại cột tiền và chiến lược dedup đa kênh.

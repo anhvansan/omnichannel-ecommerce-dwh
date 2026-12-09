@@ -15,6 +15,10 @@ clean-targets:
   - "target"
   - "dbt_packages"
 
+seeds:
+  dbt_ecom:
+    +schema: ecom_intermediate
+
 models:
   dbt_ecom:
     staging:

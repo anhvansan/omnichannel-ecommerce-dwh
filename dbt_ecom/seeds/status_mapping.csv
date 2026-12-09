@@ -1,0 +1,16 @@
+channel_code,raw_order_status,unified_order_status,status_description
+shopee,UNPAID,pending_payment,Cho thanh toan
+shopee,READY_TO_SHIP,to_ship,Cho lay hang / dong goi
+shopee,PROCESSED,to_ship,Cho lay hang / dong goi
+shopee,SHIPPED,shipping,Dang van chuyen
+shopee,TO_CONFIRM_RECEIVE,delivered,Da giao cho xac nhan
+shopee,COMPLETED,completed,Don hang hoan tat
+shopee,CANCELLED,cancelled,Don hang da huy
+shopee,TO_RETURN,returning,Dang yeu cau tra hang / hoan tien
+tiktok,UNPAID,pending_payment,Cho thanh toan
+tiktok,AWAITING_SHIPMENT,to_ship,Cho lay hang / dong goi
+tiktok,AWAITING_COLLECTION,to_ship,Cho lay hang / dong goi
+tiktok,IN_TRANSIT,shipping,Dang van chuyen
+tiktok,DELIVERED,delivered,Da giao cho xac nhan
+tiktok,COMPLETED,completed,Don hang hoan tat
+tiktok,CANCELLED,cancelled,Don hang da huy

@@ -1,0 +1,58 @@
+version: 2
+
+models:
+  - name: int_orders_unified
+    description: >
+      Unified order-level view combining Shopee and TikTok Shop.
+      Grain: 1 row = 1 unique order (order_sk).
+      Resolves remaining hash collisions via ROW_NUMBER() and maps raw statuses
+      to 7 conformed unified_order_status values.
+    columns:
+      - name: order_sk
+        description: "Primary surrogate key at order grain."
+        tests:
+          - unique
+          - not_null
+      - name: channel_code
+        description: "Sales channel ('shopee' or 'tiktok')."
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['shopee', 'tiktok']
+      - name: unified_order_status
+        description: "Conformed order status mapped via status_mapping seed."
+        tests:
+          - not_null
+          - accepted_values:
+              values:
+                - pending_payment
+                - to_ship
+                - shipping
+                - delivered
+                - completed
+                - cancelled
+                - returning
+      - name: order_created_at
+        tests:
+          - not_null
+      - name: order_updated_at
+        tests:
+          - not_null
+
+  - name: int_order_items_unified
+    description: >
+      Unified order-item view combining Shopee and TikTok Shop.
+      Grain: 1 row = 1 order item (order_item_sk).
+    columns:
+      - name: order_item_sk
+        description: "Primary surrogate key at order-item grain."
+        tests:
+          - unique
+          - not_null
+      - name: order_sk
+        description: "Foreign key to int_orders_unified."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('int_orders_unified')
+              field: order_sk
