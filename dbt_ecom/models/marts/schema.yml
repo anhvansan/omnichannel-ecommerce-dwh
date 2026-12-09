@@ -76,3 +76,24 @@ models:
       - name: cancel_reason_clean
         tests:
           - not_null
+
+  - name: mart_data_quality_reconciliation
+    description: >
+      Q5 Data Quality & Financial Reconciliation Mart.
+      Grain: 1 row = 1 check_name x channel_code.
+    columns:
+      - name: check_name
+        tests:
+          - not_null
+      - name: channel_code
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['shopee', 'tiktok']
+      - name: status
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['PASS', 'WARN', 'INFO', 'FAIL']

@@ -42,7 +42,17 @@
 - [dbt_ecom/models/marts/mart_discount_funding.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/mart_discount_funding.sql) — Q2: So sánh tỷ trọng tài trợ giảm giá Shop vs Sàn.
 - [dbt_ecom/models/marts/mart_sla.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/mart_sla.sql) — Q3: Đo tỷ lệ trễ SLA và thời gian xử lý giao hàng theo kênh & đơn vị vận chuyển.
 - [dbt_ecom/models/marts/mart_cancel_return.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/mart_cancel_return.sql) — Q4: Thống kê tỷ lệ hủy/hoàn, GMV thất thoát và lý do hủy chuẩn hóa.
-- [dbt_ecom/models/marts/schema.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/schema.yml) — Khai báo Grain và 17 data tests cho tầng Marts.
+- [dbt_ecom/models/marts/schema.yml](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/schema.yml) — Khai báo Grain và tests cho tầng Marts.
+
+## Epic 5 — Data Quality, Reconciliation & CI
+- [dbt_ecom/models/marts/mart_data_quality_reconciliation.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/models/marts/mart_data_quality_reconciliation.sql) — Q5: Bảng tổng hợp 7 chỉ số đối soát xuyên tầng và chất lượng dữ liệu.
+- [dbt_ecom/tests/assert_order_count_reconcile.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/tests/assert_order_count_reconcile.sql) — Singular test (`error`): đối soát số đơn Staging vs Core.
+- [dbt_ecom/tests/assert_tiktok_price_equation.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/tests/assert_tiktok_price_equation.sql) — Singular test (`error`): kiểm tra 100% phương trình tiền TikTok (`total_amount`).
+- [dbt_ecom/tests/assert_shopee_escrow_reconciliation.sql](file:///d:/omnichannel-ecommerce-dwh/dbt_ecom/tests/assert_shopee_escrow_reconciliation.sql) — Singular test (`warn`): giám sát sai lệch quyết toán `escrow_amount` Shopee.
+- [.github/workflows/ci.yml](file:///d:/omnichannel-ecommerce-dwh/.github/workflows/ci.yml) — CI chạy `ruff`, `pytest`, `dbt parse --target ci`, và `sqlfluff`.
+
+## Epic 6 — Orchestration (GitHub Actions)
+- [.github/workflows/daily_pipeline.yml](file:///d:/omnichannel-ecommerce-dwh/.github/workflows/daily_pipeline.yml) — Pipeline chạy tự động hằng ngày (`schedule`) và backfill (`workflow_dispatch` với `run_date`): `load_raw` ➔ `dbt_build` ➔ `dbt_test`.
 
 ## Tài liệu (`docs/`)
 - [docs/adr/001-architecture.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/001-architecture.md) — ADR-001: Lý do chọn GCS + BigQuery + dbt-bigquery & vai trò Immutable Snapshot.
@@ -50,6 +60,8 @@
 - [docs/adr/003-star-schema-and-fanout-prevention.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/003-star-schema-and-fanout-prevention.md) — ADR-003: Star Schema tách `fct_orders` và `fct_order_items` chống Fan-out Trap.
 - [docs/adr/004-asymmetric-channel-metrics.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/004-asymmetric-channel-metrics.md) — ADR-004: Xử lý bất đối xứng dữ liệu 2 sàn (`NULL` vs `0`).
 - [docs/adr/005-incremental-merge-late-arriving.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/005-incremental-merge-late-arriving.md) — ADR-005: Incremental `merge` theo `order_updated_at` xử lý Late-Arriving Updates.
+- [docs/adr/006-reconciliation-error-vs-warn.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/006-reconciliation-error-vs-warn.md) — ADR-006: Phân cấp kiểm thử tài chính Hard Error vs Soft Warn.
+- [docs/adr/007-github-actions-orchestration.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/007-github-actions-orchestration.md) — ADR-007: Chọn GitHub Actions thay thế Docker Airflow cho quy mô 127.5k dòng.
 - [docs/data_dictionary.md](file:///d:/omnichannel-ecommerce-dwh/docs/data_dictionary.md) — Data Dictionary phân loại cột tiền cấp đơn vs cấp món cho Shopee & TikTok.
-- [docs/lessons/epic_01.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_01.md), [epic_02.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_02.md), [epic_03.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_03.md), [epic_04.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_04.md) — Tổng kết kiến thức và bẫy kỹ thuật theo từng Epic.
-- [docs/progress/task-1.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.1.md) .. [task-4.2.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-4.2.md) — Nhật ký kết quả Acceptance Criteria từng task.
+- [docs/lessons/epic_01.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_01.md) .. [epic_06.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_06.md) — Tổng kết kiến thức và bẫy kỹ thuật theo từng Epic.
+- [docs/progress/task-1.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.1.md) .. [task-6.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-6.1.md) — Nhật ký kết quả Acceptance Criteria từng task.

@@ -3,7 +3,7 @@ version: 2
 sources:
   - name: ecom_raw
     description: "Raw Shopee and TikTok order snapshots loaded from GCS Parquet into BigQuery."
-    database: "{{ env_var('GCP_PROJECT_ID') }}"
+    database: "{{ env_var('GCP_PROJECT_ID', 'ci-dummy-project') }}"
     schema: ecom_raw
     tables:
       - name: raw_shopee_orders

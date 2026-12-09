@@ -10,3 +10,10 @@ dbt_ecom:
       keyfile: "{{ env_var('DBT_KEYFILE_PATH', 'secrets/gcp-sa.json') }}"
       threads: 4
       timeout_seconds: 300
+    ci:
+      type: bigquery
+      method: oauth
+      project: "ci-dummy-project"
+      dataset: ecom_staging
+      location: "asia-southeast1"
+      threads: 2

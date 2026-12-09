@@ -18,20 +18,22 @@ models:
         tests:
           - not_null
           - accepted_values:
-              values: ['shopee', 'tiktok']
+              arguments:
+                values: ['shopee', 'tiktok']
       - name: unified_order_status
         description: "Conformed order status mapped via status_mapping seed."
         tests:
           - not_null
           - accepted_values:
-              values:
-                - pending_payment
-                - to_ship
-                - shipping
-                - delivered
-                - completed
-                - cancelled
-                - returning
+              arguments:
+                values:
+                  - pending_payment
+                  - to_ship
+                  - shipping
+                  - delivered
+                  - completed
+                  - cancelled
+                  - returning
       - name: order_created_at
         tests:
           - not_null
@@ -54,5 +56,6 @@ models:
         tests:
           - not_null
           - relationships:
-              to: ref('int_orders_unified')
-              field: order_sk
+              arguments:
+                to: ref('int_orders_unified')
+                field: order_sk
