@@ -1,0 +1,112 @@
+version: 2
+
+models:
+  - name: dim_channel
+    description: "Sales channel dimension. Grain: 1 row = 1 sales channel."
+    columns:
+      - name: channel_code
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_shop
+    description: "Shop dimension across channels. Grain: 1 row = 1 unique shop per channel (shop_sk)."
+    columns:
+      - name: shop_sk
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_carrier
+    description: "Shipping carrier dimension. Grain: 1 row = 1 shipping carrier per channel (carrier_sk)."
+    columns:
+      - name: carrier_sk
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_product
+    description: "Product/SKU dimension across channels. Grain: 1 row = 1 unique SKU per channel (product_sk)."
+    columns:
+      - name: product_sk
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_date
+    description: "Calendar date dimension (2026-01-01 to 2026-12-31). Grain: 1 row = 1 date_day."
+    columns:
+      - name: date_day
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_orders
+    description: >
+      Core order fact table (incremental merge on order_sk, partitioned by order_created_date).
+      Grain: 1 row = 1 unique order (order_sk). Contains order-level money metrics and
+      aggregated item quantities; NEVER compute order revenue from fct_order_items.
+    columns:
+      - name: order_sk
+        tests:
+          - unique
+          - not_null
+      - name: channel_code
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_channel')
+                field: channel_code
+      - name: shop_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_shop')
+                field: shop_sk
+      - name: carrier_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_carrier')
+                field: carrier_sk
+      - name: order_created_date
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+
+  - name: fct_order_items
+    description: >
+      Core order-item fact table (incremental merge on order_item_sk, partitioned by order_created_date).
+      Grain: 1 row = 1 order item (order_item_sk).
+    columns:
+      - name: order_item_sk
+        tests:
+          - unique
+          - not_null
+      - name: order_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fct_orders')
+                field: order_sk
+      - name: product_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: product_sk
+      - name: shop_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_shop')
+                field: shop_sk
