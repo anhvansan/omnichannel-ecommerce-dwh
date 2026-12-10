@@ -54,6 +54,13 @@
 ## Epic 6 — Orchestration (GitHub Actions)
 - [.github/workflows/daily_pipeline.yml](file:///d:/omnichannel-ecommerce-dwh/.github/workflows/daily_pipeline.yml) — Pipeline chạy tự động hằng ngày (`schedule`) và backfill (`workflow_dispatch` với `run_date`): `load_raw` ➔ `dbt_build` ➔ `dbt_test`.
 
+## Epic 7 — Serving Dashboard & Portfolio Docs
+- [src/dashboard/bq_client.py](file:///d:/omnichannel-ecommerce-dwh/src/dashboard/bq_client.py) — Kết nối BigQuery với `@st.cache_data(ttl=3600)` đọc SQL từ `src/dashboard/queries/`.
+- [src/dashboard/app.py](file:///d:/omnichannel-ecommerce-dwh/src/dashboard/app.py) — Streamlit Dashboard 4 trang trả lời Q1–Q5 và hiển thị rõ Data Limitations.
+- [README.md](file:///d:/omnichannel-ecommerce-dwh/README.md) — Portfolio README trọng tâm kỹ năng Analytics Engineering.
+- [docs/executive_insight_memo.md](file:///d:/omnichannel-ecommerce-dwh/docs/executive_insight_memo.md) — Báo cáo điều hành trả lời Q1–Q5 kèm số liệu BigQuery.
+- [docs/lessons/interview_prep.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/interview_prep.md) — 12 câu hỏi phỏng vấn AE thực chiến theo ADR-001..ADR-007.
+
 ## Tài liệu (`docs/`)
 - [docs/adr/001-architecture.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/001-architecture.md) — ADR-001: Lý do chọn GCS + BigQuery + dbt-bigquery & vai trò Immutable Snapshot.
 - [docs/adr/002-entity-resolution-and-dedup.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/002-entity-resolution-and-dedup.md) — ADR-002: Entity Resolution, phân loại cột tiền và chiến lược dedup đa kênh.
@@ -63,5 +70,5 @@
 - [docs/adr/006-reconciliation-error-vs-warn.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/006-reconciliation-error-vs-warn.md) — ADR-006: Phân cấp kiểm thử tài chính Hard Error vs Soft Warn.
 - [docs/adr/007-github-actions-orchestration.md](file:///d:/omnichannel-ecommerce-dwh/docs/adr/007-github-actions-orchestration.md) — ADR-007: Chọn GitHub Actions thay thế Docker Airflow cho quy mô 127.5k dòng.
 - [docs/data_dictionary.md](file:///d:/omnichannel-ecommerce-dwh/docs/data_dictionary.md) — Data Dictionary phân loại cột tiền cấp đơn vs cấp món cho Shopee & TikTok.
-- [docs/lessons/epic_01.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_01.md) .. [epic_06.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_06.md) — Tổng kết kiến thức và bẫy kỹ thuật theo từng Epic.
-- [docs/progress/task-1.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.1.md) .. [task-6.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-6.1.md) — Nhật ký kết quả Acceptance Criteria từng task.
+- [docs/lessons/epic_01.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_01.md) .. [epic_07.md](file:///d:/omnichannel-ecommerce-dwh/docs/lessons/epic_07.md) — Tổng kết kiến thức và bẫy kỹ thuật theo từng Epic.
+- [docs/progress/task-1.1.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-1.1.md) .. [task-7.3.md](file:///d:/omnichannel-ecommerce-dwh/docs/progress/task-7.3.md) — Nhật ký kết quả Acceptance Criteria từng task.
