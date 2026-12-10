@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Analytics Engineering and Data Warehouse architecture diagram" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/></filter>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1D4ED8"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7C3AED"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker>
+<symbol id="l-sql" viewBox="0 0 36 36"><path d="M4 9v18c0 3 6.3 5 14 5s14-2 14-5V9z" fill="#6B7280"/><ellipse cx="18" cy="9" rx="14" ry="5" fill="#CC2927"/><path d="M4 16c0 3 6.3 5 14 5s14-2 14-5M4 23c0 3 6.3 5 14 5s14-2 14-5" fill="none" stroke="#CC2927" stroke-width="2.2"/></symbol>
+<symbol id="l-py" viewBox="0 0 36 36"><path d="M18 3c-6 0-6 2.6-6 4.5V11h6.2v1H9.5C6 12 3 14.5 3 19s2.5 6.5 5 6.5H11v-3.3c0-2.5 2.2-4.7 4.8-4.7h6.4c2 0 3.8-1.7 3.8-3.7V7.5C26 5 23 3 18 3z" fill="#3776AB"/><path d="M18 33c6 0 6-2.6 6-4.5V25h-6.2v-1h8.7c3.5 0 6.5-2.5 6.5-7s-2.5-6.5-5-6.5H25v3.3c0 2.5-2.2 4.7-4.8 4.7h-6.4c-2 0-3.8 1.7-3.8 3.7v6.3C10 31 13 33 18 33z" fill="#FFD43B"/><circle cx="14.5" cy="7.5" r="1.4" fill="#fff"/><circle cx="21.5" cy="28.5" r="1.4" fill="#fff"/></symbol>
+<symbol id="l-gcs" viewBox="0 0 36 36"><polygon points="18,2 32,10 32,26 18,34 4,26 4,10" fill="#4285F4"/><path d="M11 14h14l-1.6 11h-10.8z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><ellipse cx="18" cy="14" rx="7" ry="2" fill="none" stroke="#fff" stroke-width="2"/></symbol>
+<symbol id="l-bq" viewBox="0 0 36 36"><polygon points="18,2 32,10 32,26 18,34 4,26 4,10" fill="#669DF6"/><circle cx="17" cy="16.5" r="6" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M21.5 21l5 5" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/><path d="M14.5 19v-3M17 19v-5M19.5 19v-2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="l-dbt" viewBox="0 0 36 36"><rect x="1" y="1" width="34" height="34" rx="9" fill="#FF694B"/><text x="18" y="23.5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">dbt</text></symbol>
+<symbol id="l-st" viewBox="0 0 36 36"><polygon points="18,3 34,11 18,19 2,11" fill="#FF4B4B"/><polygon points="2,15 18,23 34,15 34,18.5 18,26.5 2,18.5" fill="#BD4043"/><polygon points="2,22.5 18,30.5 34,22.5 34,26 18,34 2,26" fill="#7D353B"/></symbol>
+<symbol id="l-gha" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#24292F"/><circle cx="18" cy="18" r="10.5" fill="none" stroke="#2088FF" stroke-width="3"/><polygon points="15,13 25,18 15,23" fill="#fff"/></symbol>
+</defs>
+<rect width="1600" height="900" fill="#F8FAFC"/>
+<text x="30" y="44" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#0F172A" text-anchor="start">Omnichannel E-commerce Orders Data Warehouse</text>
+<text x="30" y="70" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#64748B" text-anchor="start">Analytics Engineering architecture  ·  Shopee + TikTok Shop → GCS → BigQuery + dbt → Streamlit</text>
+<rect x="1382.5" y="26" width="187.5" height="28" rx="14.0" fill="#0F172A"/>
+<text x="1476.25" y="44.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">Single Source of Truth</text>
+<text x="30" y="92" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.8">1  ·  SOURCE &amp; BATCH EXTRACTION</text>
+<text x="370" y="92" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.8">2  ·  IMMUTABLE DATA LAKE</text>
+<text x="650" y="92" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.8">3  ·  CLOUD DATA WAREHOUSE  ·  dbt LAYERING</text>
+<text x="1320" y="92" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.8">4  ·  SERVING &amp; BI</text>
+<rect x="30" y="100" width="300" height="606" rx="16" fill="#fff" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="370" y="100" width="250" height="606" rx="16" fill="#fff" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="650" y="100" width="640" height="606" rx="16" fill="#fff" stroke="#3B82F6" stroke-width="2" filter="url(#sh)"/>
+<rect x="1320" y="100" width="250" height="606" rx="16" fill="#fff" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="50" y="116" width="260" height="276" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<use href="#l-sql" x="62" y="126" width="36" height="36"/>
+<text x="108" y="148" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">SQL Server</text>
+<text x="108" y="166" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#64748B" text-anchor="start">vietnam_ecommerce · Read-Only</text>
+<rect x="62" y="186" width="236" height="56" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="74" y="209" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#0F172A" text-anchor="start">shopee_orders</text>
+<text x="74" y="229" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#475569" text-anchor="start">25,546 rows · 84 cols</text>
+<rect x="62" y="254" width="236" height="56" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="74" y="277" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#0F172A" text-anchor="start">tiktok_orders</text>
+<text x="74" y="297" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#475569" text-anchor="start">102,000 rows · 71 cols</text>
+<text x="62" y="336" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#64748B" text-anchor="start">2 separate flat tables</text>
+<rect x="62.0" y="348" width="140.1" height="26" rx="13.0" fill="#CC2927"/>
+<text x="132.03" y="365.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">127,546 rows total</text>
+<rect x="50" y="424" width="260" height="266" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<use href="#l-py" x="62" y="434" width="36" height="36"/>
+<text x="108" y="454" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Python Batch Extractor</text>
+<text x="108" y="472" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#64748B" text-anchor="start">SQL Server → GCS Parquet</text>
+<circle cx="68" cy="500" r="4" fill="#3776AB"/>
+<text x="80" y="504" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">Incremental watermark</text>
+<text x="80" y="521" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#64748B" text-anchor="start">update_time / updated_time</text>
+<circle cx="68" cy="548" r="4" fill="#3776AB"/>
+<text x="80" y="552" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">PyArrow explicit schema</text>
+<text x="80" y="569" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#64748B" text-anchor="start">Strict types, no inference</text>
+<circle cx="68" cy="596" r="4" fill="#3776AB"/>
+<text x="80" y="600" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">Safe timestamp parsing</text>
+<text x="80" y="617" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#64748B" text-anchor="start">Bad rows → DLQ</text>
+<use href="#l-gcs" x="388" y="110" width="30" height="30"/>
+<text x="426" y="131" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Google Cloud Storage</text>
+<rect x="390" y="160" width="210" height="200" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+<text x="404" y="188" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="start">raw/*.parquet</text>
+<text x="404" y="212" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start">Immutable Snapshot</text>
+<rect x="404.0" y="226" width="58.3" height="22" rx="11.0" fill="#fff" stroke="#93C5FD" stroke-width="1.2"/>
+<text x="433.14" y="241.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#1D4ED8" text-anchor="middle">Snappy</text>
+<rect x="470.0" y="226" width="102.9" height="22" rx="11.0" fill="#fff" stroke="#93C5FD" stroke-width="1.2"/>
+<text x="521.47" y="241.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#1D4ED8" text-anchor="middle">strict schema</text>
+<rect x="410" y="300" width="26" height="40" rx="4" fill="#93C5FD" opacity="0.45"/>
+<rect x="450" y="278" width="26" height="62" rx="4" fill="#93C5FD" opacity="0.55"/>
+<rect x="490" y="310" width="26" height="30" rx="4" fill="#93C5FD" opacity="0.65"/>
+<rect x="530" y="288" width="26" height="52" rx="4" fill="#93C5FD" opacity="0.75"/>
+<rect x="390" y="400" width="210" height="200" rx="12" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="404" y="428" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#B91C1C" text-anchor="start">rejected/*.jsonl</text>
+<text x="404" y="452" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start">Dead-Letter Queue (DLQ)</text>
+<text x="404" y="472" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#475569" text-anchor="start">Parse / validation errors</text>
+<rect x="404.0" y="492" width="120.0" height="24" rx="12.0" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+<text x="464.025" y="508.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#047857" text-anchor="middle">0 rejected rows</text>
+<use href="#l-bq" x="668" y="106" width="30" height="30"/>
+<text x="706" y="128" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start">Google BigQuery</text>
+<text x="868" y="128" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#64748B" text-anchor="start">+</text>
+<use href="#l-dbt" x="884" y="106" width="30" height="30"/>
+<text x="922" y="128" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start">dbt-bigquery</text>
+<rect x="668.0" y="146" width="193.4" height="24" rx="12.0" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+<text x="764.71" y="162.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#047857" text-anchor="middle">74 PASS · 1 WARN · 0 ERROR</text>
+<rect x="869.4" y="146" width="166.7" height="24" rx="12.0" fill="#1D4ED8"/>
+<text x="952.79" y="162.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">100% Financial Tie-out</text>
+<rect x="1044.2" y="146" width="220.1" height="24" rx="12.0" fill="#FF694B"/>
+<text x="1154.2099999999998" y="162.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">127.5k → 104,977 unique orders</text>
+<rect x="668" y="184" width="604" height="90" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
+<rect x="668" y="194" width="5" height="70" rx="2.5" fill="#94A3B8"/>
+<text x="688" y="209" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Raw</text>
+<text x="722.36" y="209" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#475569" text-anchor="start">ecom_raw</text>
+<rect x="941.9" y="194" width="320.1" height="24" rx="12.0" fill="#fff" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="1101.925" y="210.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">Free Batch Load · Partitioned by created date</text>
+<rect x="688.0" y="224" width="130.1" height="22" rx="6" fill="#fff" stroke="#94A3B8" stroke-width="1"/>
+<text x="753.035" y="239" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">raw_shopee_orders</text>
+<rect x="826.1" y="224" width="130.1" height="22" rx="6" fill="#fff" stroke="#94A3B8" stroke-width="1"/>
+<text x="891.1049999999999" y="239" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">raw_tiktok_orders</text>
+<text x="688" y="264" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#64748B" text-anchor="start">Parquet from GCS · one table per channel</text>
+<path d="M970 274 V288" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="668" y="288" width="604" height="90" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+<rect x="668" y="298" width="5" height="70" rx="2.5" fill="#3B82F6"/>
+<text x="688" y="313" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Staging</text>
+<text x="754.84" y="313" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#475569" text-anchor="start">ecom_staging</text>
+<rect x="1048.6" y="298" width="213.4" height="24" rx="12.0" fill="#fff" stroke="#93C5FD" stroke-width="1.2"/>
+<text x="1155.2849999999999" y="314.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">DENSE_RANK() multi-item dedup</text>
+<rect x="853.8" y="298" width="186.8" height="24" rx="12.0" fill="#fff" stroke="#93C5FD" stroke-width="1.2"/>
+<text x="947.1949999999999" y="314.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">SHA256 immutable order_sk</text>
+<rect x="688.0" y="328" width="130.1" height="22" rx="6" fill="#fff" stroke="#3B82F6" stroke-width="1"/>
+<text x="753.035" y="343" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">stg_shopee_orders</text>
+<rect x="826.1" y="328" width="130.1" height="22" rx="6" fill="#fff" stroke="#3B82F6" stroke-width="1"/>
+<text x="891.1049999999999" y="343" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">stg_tiktok_orders</text>
+<text x="688" y="368" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#64748B" text-anchor="start">order_sk = SHA256(channel | user_id | created_ts | total_amount)</text>
+<path d="M970 378 V392" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="668" y="392" width="604" height="90" rx="12" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.4"/>
+<rect x="668" y="402" width="5" height="70" rx="2.5" fill="#8B5CF6"/>
+<text x="688" y="417" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Intermediate</text>
+<text x="795.44" y="417" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#475569" text-anchor="start">ecom_intermediate</text>
+<rect x="1162.0" y="402" width="100.0" height="24" rx="12.0" fill="#fff" stroke="#C4B5FD" stroke-width="1.2"/>
+<text x="1211.98" y="418.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9" text-anchor="middle">ROW_NUMBER()</text>
+<rect x="688.0" y="432" width="217.3" height="22" rx="6" fill="#fff" stroke="#8B5CF6" stroke-width="1"/>
+<text x="796.65" y="447" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">status_mapping (seed) · 15 → 7</text>
+<rect x="913.3" y="432" width="136.8" height="22" rx="6" fill="#fff" stroke="#8B5CF6" stroke-width="1"/>
+<text x="981.6899999999999" y="447" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">int_orders_unified</text>
+<rect x="1058.1" y="432" width="170.3" height="22" rx="6" fill="#fff" stroke="#8B5CF6" stroke-width="1"/>
+<text x="1143.245" y="447" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">int_order_items_unified</text>
+<text x="688" y="472" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#64748B" text-anchor="start">Unify both channels · standardize order statuses</text>
+<path d="M970 482 V496" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="668" y="496" width="604" height="90" rx="12" fill="#FFF7ED" stroke="#FF694B" stroke-width="1.4"/>
+<rect x="668" y="506" width="5" height="70" rx="2.5" fill="#FF694B"/>
+<text x="688" y="521" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Core Star Schema</text>
+<text x="827.92" y="521" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#475569" text-anchor="start">ecom_core</text>
+<rect x="1015.2" y="506" width="246.8" height="24" rx="12.0" fill="#FF694B"/>
+<text x="1138.6100000000001" y="522.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">Incremental MERGE · 3-day Lookback</text>
+<rect x="688.0" y="536" width="244.1" height="22" rx="6" fill="#fff" stroke="#FF694B" stroke-width="1"/>
+<text x="810.0699999999999" y="551" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">fct_orders · 104,977 unique orders</text>
+<rect x="940.1" y="536" width="224.0" height="22" rx="6" fill="#fff" stroke="#FF694B" stroke-width="1"/>
+<text x="1052.145" y="551" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">fct_order_items · 127,217 items</text>
+<rect x="1172.2" y="536" width="76.4" height="22" rx="6" fill="#fff" stroke="#FF694B" stroke-width="1"/>
+<text x="1210.345" y="551" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">5 × dim_*</text>
+<text x="688" y="576" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#64748B" text-anchor="start">Late-arriving updates across partitions · watermark on order_updated_at</text>
+<path d="M970 586 V600" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<rect x="668" y="600" width="604" height="90" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.4"/>
+<rect x="668" y="610" width="5" height="70" rx="2.5" fill="#10B981"/>
+<text x="688" y="625" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Business Marts</text>
+<text x="811.68" y="625" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#475569" text-anchor="start">ecom_marts</text>
+<rect x="1142.0" y="610" width="120.0" height="24" rx="12.0" fill="#fff" stroke="#6EE7B7" stroke-width="1.2"/>
+<text x="1201.9750000000001" y="626.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#047857" text-anchor="middle">Answers Q1 – Q5</text>
+<rect x="688.0" y="634" width="156.9" height="22" rx="6" fill="#fff" stroke="#10B981" stroke-width="1"/>
+<text x="766.455" y="649" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">Q1 mart_fee_breakdown</text>
+<rect x="852.9" y="634" width="177.0" height="22" rx="6" fill="#fff" stroke="#10B981" stroke-width="1"/>
+<text x="941.43" y="649" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">Q2 mart_discount_funding</text>
+<rect x="1038.0" y="634" width="89.8" height="22" rx="6" fill="#fff" stroke="#10B981" stroke-width="1"/>
+<text x="1082.855" y="649" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">Q3 mart_sla</text>
+<rect x="688.0" y="660" width="156.9" height="22" rx="6" fill="#fff" stroke="#10B981" stroke-width="1"/>
+<text x="766.455" y="675" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">Q4 mart_cancel_return</text>
+<rect x="852.9" y="660" width="250.8" height="22" rx="6" fill="#fff" stroke="#10B981" stroke-width="1"/>
+<text x="978.3349999999999" y="675" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11" fill="#0F172A" text-anchor="middle">Q5 mart_data_quality_reconciliation</text>
+<rect x="1340" y="116" width="210" height="574" rx="12" fill="#FFF5F5" stroke="#FCA5A5" stroke-width="1.2"/>
+<use href="#l-st" x="1354" y="126" width="36" height="36"/>
+<text x="1398" y="148" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Streamlit</text>
+<text x="1398" y="166" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#64748B" text-anchor="start">Dashboard · 4 Pages</text>
+<rect x="1354" y="196" width="182" height="46" rx="10" fill="#fff" stroke="#FECACA" stroke-width="1.2"/>
+<circle cx="1374" cy="219" r="11" fill="#FF4B4B"/>
+<text x="1374" y="223.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="1392" y="223.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">Executive Overview</text>
+<rect x="1354" y="254" width="182" height="46" rx="10" fill="#fff" stroke="#FECACA" stroke-width="1.2"/>
+<circle cx="1374" cy="277" r="11" fill="#FF4B4B"/>
+<text x="1374" y="281.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="1392" y="281.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">Revenue, Fees &amp; Discounts</text>
+<rect x="1354" y="312" width="182" height="46" rx="10" fill="#fff" stroke="#FECACA" stroke-width="1.2"/>
+<circle cx="1374" cy="335" r="11" fill="#FF4B4B"/>
+<text x="1374" y="339.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="1392" y="339.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">SLA &amp; Cancel/Return</text>
+<rect x="1354" y="370" width="182" height="46" rx="10" fill="#fff" stroke="#FECACA" stroke-width="1.2"/>
+<circle cx="1374" cy="393" r="11" fill="#FF4B4B"/>
+<text x="1374" y="397.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1392" y="397.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">Data Quality &amp; Recon</text>
+<rect x="1372" y="520" width="20" height="40" rx="4" fill="#FF4B4B" opacity="0.35"/>
+<rect x="1402" y="490" width="20" height="70" rx="4" fill="#FF4B4B" opacity="0.47"/>
+<rect x="1432" y="508" width="20" height="52" rx="4" fill="#FF4B4B" opacity="0.59"/>
+<rect x="1462" y="468" width="20" height="92" rx="4" fill="#FF4B4B" opacity="0.71"/>
+<rect x="1492" y="496" width="20" height="64" rx="4" fill="#FF4B4B" opacity="0.83"/>
+<text x="1354" y="600" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#64748B" text-anchor="start">Reads ecom_marts only</text>
+<rect x="1354.0" y="633" width="171.7" height="24" rx="12.0" fill="#FF4B4B"/>
+<text x="1439.86" y="649.0" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">@st.cache_data(ttl=3600)</text>
+<path d="M180 392 V424" fill="none" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<path d="M310 520 H345 V229 H390" fill="none" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<path d="M600 229 H668" fill="none" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<path d="M1272 645 H1340" fill="none" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<path d="M310 600 H360 V500 H390" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<rect x="30" y="722" width="1540" height="92" rx="14" fill="#FAF5FF" stroke="#A78BFA" stroke-width="1.5" stroke-dasharray="7 5"/>
+<use href="#l-gha" x="50" y="750" width="38" height="38"/>
+<text x="100" y="768" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">GitHub Actions</text>
+<text x="100" y="787" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#6D28D9" text-anchor="start">Zero-cost Orchestration &amp; CI</text>
+<rect x="320" y="732" width="610" height="72" rx="10" fill="#fff" stroke="#C4B5FD" stroke-width="1.2"/>
+<text x="336" y="753" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#5B21B6" text-anchor="start">Daily Schedule (cron)  +  Manual Backfill (workflow_dispatch · run_date)</text>
+<rect x="336.0" y="764" width="75.7" height="26" rx="13.0" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.2"/>
+<text x="373.84" y="781.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#5B21B6" text-anchor="middle">Load Raw</text>
+<path d="M415.68 777 H433.68" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ap)"/>
+<rect x="439.7" y="764" width="82.6" height="26" rx="13.0" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.2"/>
+<text x="481.0" y="781.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#5B21B6" text-anchor="middle">dbt build</text>
+<path d="M526.3199999999999 777 H544.3199999999999" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ap)"/>
+<rect x="550.3" y="764" width="75.7" height="26" rx="13.0" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.2"/>
+<text x="588.16" y="781.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#5B21B6" text-anchor="middle">dbt test</text>
+<rect x="950" y="732" width="330" height="72" rx="10" fill="#fff" stroke="#C4B5FD" stroke-width="1.2"/>
+<text x="966" y="753" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#5B21B6" text-anchor="start">CI Pipeline</text>
+<rect x="966.0" y="764" width="48.1" height="26" rx="13.0" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="990.03" y="781.0" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#24292F" text-anchor="middle">ruff</text>
+<rect x="1022.1" y="764" width="62.1" height="26" rx="13.0" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="1053.105" y="781.0" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#24292F" text-anchor="middle">pytest</text>
+<rect x="1092.1" y="764" width="167.3" height="26" rx="13.0" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="1175.8075" y="781.0" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#24292F" text-anchor="middle">dbt parse --target ci</text>
+<rect x="1300" y="732" width="254" height="72" rx="10" fill="#fff" stroke="#C4B5FD" stroke-width="1.2"/>
+<text x="1316" y="753" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#5B21B6" text-anchor="start">Quality Gate</text>
+<rect x="1316.0" y="764" width="124.4" height="26" rx="13.0" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+<text x="1378.2" y="781.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#047857" text-anchor="middle">74/75 dbt tests</text>
+<path d="M760 722 V694" fill="none" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ap)"/>
+<path d="M1110 732 V694" fill="none" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ap)"/>
+<rect x="30" y="828" width="880" height="52" rx="10" fill="#fff" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="48" y="859" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">Legend</text>
+<path d="M120 854 H170" fill="none" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/>
+<text x="180" y="858" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#334155" text-anchor="start">Main data &amp; dbt lineage flow</text>
+<path d="M395 854 H445" fill="none" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ap)"/>
+<text x="455" y="858" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#334155" text-anchor="start">Orchestration / CI trigger</text>
+<path d="M650 854 H700" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<text x="710" y="858" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#334155" text-anchor="start">DLQ (rejected/) path</text>
+<text x="1570" y="858" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B" text-anchor="end">Shopee + TikTok Shop  ·  127.5k source rows → 104,977 unique orders</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0N2NkYzA5Mi0zMzQyLTQ1ZGItOTZmYS1lYzBhYmIwZTQ1ZDQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEK948dYt7FbFv50TtitPGQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMzg2NTA2Zi1kMjg0LTQ0YTEtYmVjOC03ZTdjZTliOGVhYzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNomJ90g9jIHmNKqzUfZjPSygAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZhU0L3kPz3i8Jte7zWDUWSqOJV8IjbdHeshXVxk10gCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJVp2/LwR7G/4TbU9m0PCkoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEhrtip1domydxZuBvxGy+q/pIgirW0xHQTbUbprM2NPZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GYCdZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ3Y2RjMDkyLTMzNDItNDVkYi05NmZhLWVjMGFiYjBlNDVkNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMzZWU5ODZhLWU5MDctNGE1Zi05N2YxLWIzNDU3YmZkY2I4Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBmFTQveQ/PeLwm17vNYNRZKo4lXwiNt0d6yFdXGTXSAKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0pxLcZjbVA1H5Y9fvKhVLNLXiDYOQtcaoUxJK3x8OBiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggH+VXV5e4iZKWaocfyq1lOVHha7OuLkULc/f07ymRTMV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQN3GTHSTC9W2Ce22P11/EEEemGzCdIdgjvjkRFEne+bF4T5tb6geh0Q269Qy59zw+SdoVgpS4ozoAQ0L94Iv5iI=</c2pa:manifest></metadata></svg>

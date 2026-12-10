@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Multi-grain star schema ERD" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+<marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0D9488"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#F8FAFC"/>
+<text x="30" y="40" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#0F172A" text-anchor="start">Multi-Grain Star Schema  ·  Core &amp; Marts</text>
+<text x="30" y="63" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" fill="#64748B" text-anchor="start">BigQuery  ecom_core → ecom_marts  ·  Kimball dimensional model  ·  Shopee + TikTok Shop</text>
+<text x="30" y="86" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.8">CONFORMED DIMENSIONS  ·  ecom_core</text>
+<text x="450" y="86" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.8">FACT TABLES, 2 GRAINS  ·  ecom_core</text>
+<text x="1200" y="86" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.8">BUSINESS MARTS  ·  ecom_marts</text>
+<rect x="30" y="96" width="270" height="101" rx="10" fill="#fff" stroke="#DDD6FE" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M30 134 V106 a10 10 0 0 1 10 -10 H290 a10 10 0 0 1 10 10 V134 z" fill="#F3F0FF"/>
+<line x1="30" y1="134" x2="300" y2="134" stroke="#DDD6FE" stroke-width="1"/>
+<text x="44" y="113" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#4C1D95" text-anchor="start">dim_shop</text>
+<text x="44" y="127" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" fill="#7C5CC4" text-anchor="start">20 shops</text>
+<rect x="44" y="135.5" width="24" height="14" rx="4" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+<text x="56" y="146.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">PK</text>
+<text x="74" y="146.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">shop_sk</text>
+<circle cx="56" cy="161.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="165.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">channel_code</text>
+<circle cx="56" cy="180.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="184.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">shop_name</text>
+<rect x="30" y="209" width="270" height="82" rx="10" fill="#fff" stroke="#DDD6FE" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M30 247 V219 a10 10 0 0 1 10 -10 H290 a10 10 0 0 1 10 10 V247 z" fill="#F3F0FF"/>
+<line x1="30" y1="247" x2="300" y2="247" stroke="#DDD6FE" stroke-width="1"/>
+<text x="44" y="226" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#4C1D95" text-anchor="start">dim_carrier</text>
+<text x="44" y="240" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" fill="#7C5CC4" text-anchor="start">23 carriers</text>
+<rect x="44" y="248.5" width="24" height="14" rx="4" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+<text x="56" y="259.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">PK</text>
+<text x="74" y="259.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">carrier_sk</text>
+<circle cx="56" cy="274.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="278.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">shipping_carrier</text>
+<rect x="30" y="303" width="270" height="139" rx="10" fill="#fff" stroke="#DDD6FE" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M30 341 V313 a10 10 0 0 1 10 -10 H290 a10 10 0 0 1 10 10 V341 z" fill="#F3F0FF"/>
+<line x1="30" y1="341" x2="300" y2="341" stroke="#DDD6FE" stroke-width="1"/>
+<text x="44" y="320" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#4C1D95" text-anchor="start">dim_date</text>
+<text x="44" y="334" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" fill="#7C5CC4" text-anchor="start">457 days · 2025-10-01 – 2026-12-31</text>
+<rect x="44" y="342.5" width="24" height="14" rx="4" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+<text x="56" y="353.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">PK</text>
+<text x="74" y="353.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">date_day</text>
+<circle cx="56" cy="368.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="372.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">year</text>
+<circle cx="56" cy="387.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="391.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">month</text>
+<circle cx="56" cy="406.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="410.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">quarter</text>
+<circle cx="56" cy="425.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="429.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">day_of_week</text>
+<rect x="30" y="454" width="270" height="101" rx="10" fill="#fff" stroke="#DDD6FE" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M30 492 V464 a10 10 0 0 1 10 -10 H290 a10 10 0 0 1 10 10 V492 z" fill="#F3F0FF"/>
+<line x1="30" y1="492" x2="300" y2="492" stroke="#DDD6FE" stroke-width="1"/>
+<text x="44" y="471" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#4C1D95" text-anchor="start">dim_channel</text>
+<text x="44" y="485" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" fill="#7C5CC4" text-anchor="start">2 channels</text>
+<rect x="44" y="493.5" width="24" height="14" rx="4" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+<text x="56" y="504.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">PK</text>
+<text x="74" y="504.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">channel_code</text>
+<text x="286" y="504.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-style="italic" fill="#64748B" text-anchor="end">shopee | tiktok</text>
+<circle cx="56" cy="519.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="523.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">channel_name</text>
+<circle cx="56" cy="538.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="542.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">has_fee_data</text>
+<rect x="30" y="567" width="270" height="120" rx="10" fill="#fff" stroke="#DDD6FE" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M30 605 V577 a10 10 0 0 1 10 -10 H290 a10 10 0 0 1 10 10 V605 z" fill="#F3F0FF"/>
+<line x1="30" y1="605" x2="300" y2="605" stroke="#DDD6FE" stroke-width="1"/>
+<text x="44" y="584" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#4C1D95" text-anchor="start">dim_product</text>
+<text x="44" y="598" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" fill="#7C5CC4" text-anchor="start">721 SKUs</text>
+<rect x="44" y="606.5" width="24" height="14" rx="4" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+<text x="56" y="617.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">PK</text>
+<text x="74" y="617.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">product_sk</text>
+<circle cx="56" cy="632.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="636.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">channel_code</text>
+<circle cx="56" cy="651.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="655.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">product_id</text>
+<circle cx="56" cy="670.5" r="2.2" fill="#CBD5E1"/>
+<text x="74" y="674.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">sku_name</text>
+<rect x="450" y="96" width="560" height="267" rx="12" fill="#fff" stroke="#3B82F6" stroke-width="2" filter="url(#sh)"/>
+<path d="M450 158 V108 a12 12 0 0 1 12 -12 H998 a12 12 0 0 1 12 12 V158 z" fill="#EFF6FF"/>
+<line x1="450" y1="158" x2="1010" y2="158" stroke="#3B82F6" stroke-width="1"/>
+<text x="464" y="113" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#1E3A8A" text-anchor="start"></text>
+<text x="466" y="119" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#1E3A8A" text-anchor="start">fct_orders</text>
+<rect x="569.5" y="104" width="145.9" height="20" rx="10.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="642.4449999999999" y="117.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#475569" text-anchor="middle">104,977 unique orders</text>
+<rect x="723.4" y="104" width="206.8" height="20" rx="10.0" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1.1"/>
+<text x="826.785" y="117.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#92400E" text-anchor="middle">Incremental MERGE (3d Lookback)</text>
+<rect x="466.0" y="130" width="476.2" height="20" rx="10.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="704.1" y="143.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">PARTITION BY order_created_date · CLUSTER BY channel_code, unified_order_status</text>
+<line x1="738" y1="166" x2="738" y2="355" stroke="#E2E8F0"/>
+<text x="466" y="177" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748B" text-anchor="start" letter-spacing="0.8">KEYS</text>
+<rect x="466" y="182.5" width="24" height="14" rx="4" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+<text x="478" y="193.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">PK</text>
+<text x="496" y="193.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">order_sk</text>
+<text x="722" y="193.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-style="italic" fill="#64748B" text-anchor="end">SHA256 immutable</text>
+<rect x="466" y="201.5" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="478" y="212.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="496" y="212.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">order_created_date</text>
+<rect x="466" y="220.5" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="478" y="231.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="496" y="231.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">channel_code</text>
+<rect x="466" y="239.5" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="478" y="250.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="496" y="250.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">shop_sk</text>
+<rect x="466" y="258.5" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="478" y="269.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="496" y="269.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">carrier_sk</text>
+<text x="466" y="298" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748B" text-anchor="start" letter-spacing="0.8">STATUS &amp; WATERMARK</text>
+<circle cx="478" cy="310.5" r="2.2" fill="#CBD5E1"/>
+<text x="496" y="314.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">unified_order_status</text>
+<text x="738" y="314.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-style="italic" fill="#64748B" text-anchor="end">7 statuses</text>
+<circle cx="478" cy="329.5" r="2.2" fill="#CBD5E1"/>
+<text x="496" y="333.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">order_updated_at</text>
+<text x="738" y="333.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-style="italic" fill="#64748B" text-anchor="end">watermark</text>
+<text x="750" y="177" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748B" text-anchor="start" letter-spacing="0.8">ORDER-LEVEL MEASURES  (ANTI FAN-OUT)</text>
+<rect x="750" y="182.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="193.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="193.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">buyer_total_amount</text>
+<rect x="750" y="201.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="212.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="212.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">gmv_non_cancelled</text>
+<rect x="750" y="220.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="231.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="231.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">net_merchandise_value</text>
+<rect x="750" y="239.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="250.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="250.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">seller_discount</text>
+<rect x="750" y="258.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="269.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="269.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">platform_discount</text>
+<rect x="750" y="277.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="288.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="288.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">total_platform_fees</text>
+<text x="994" y="288.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-style="italic" fill="#64748B" text-anchor="end">NULL TikTok</text>
+<rect x="750" y="296.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="307.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="307.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">net_payout_amount</text>
+<text x="994" y="307.0" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-style="italic" fill="#64748B" text-anchor="end">escrow; NULL TikTok</text>
+<rect x="750" y="315.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="326.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="326.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">is_ship_sla_breached</text>
+<rect x="750" y="334.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="345.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="345.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">is_delivery_sla_breached</text>
+<rect x="450" y="433" width="560" height="191" rx="12" fill="#fff" stroke="#BFDBFE" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M450 495 V445 a12 12 0 0 1 12 -12 H998 a12 12 0 0 1 12 12 V495 z" fill="#EFF6FF"/>
+<line x1="450" y1="495" x2="1010" y2="495" stroke="#BFDBFE" stroke-width="1"/>
+<text x="464" y="450" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#1E3A8A" text-anchor="start"></text>
+<text x="466" y="456" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#1E3A8A" text-anchor="start">fct_order_items</text>
+<rect x="615.2" y="441" width="133.7" height="20" rx="10.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="682.105" y="454.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#475569" text-anchor="middle">127,217 order items</text>
+<rect x="466.0" y="467" width="418.2" height="20" rx="10.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="675.1" y="480.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">PARTITION BY order_created_date · CLUSTER BY channel_code, product_sk</text>
+<line x1="738" y1="503" x2="738" y2="616" stroke="#E2E8F0"/>
+<text x="466" y="514" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748B" text-anchor="start" letter-spacing="0.8">KEYS</text>
+<rect x="466" y="519.5" width="24" height="14" rx="4" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+<text x="478" y="530.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">PK</text>
+<text x="496" y="530.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">order_item_sk</text>
+<rect x="466" y="538.5" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="478" y="549.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="496" y="549.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">order_sk</text>
+<rect x="466" y="557.5" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="478" y="568.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="496" y="568.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">product_sk</text>
+<rect x="466" y="576.5" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="478" y="587.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="496" y="587.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">order_created_date</text>
+<rect x="466" y="595.5" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="478" y="606.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="496" y="606.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">channel_code</text>
+<text x="750" y="514" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748B" text-anchor="start" letter-spacing="0.8">ITEM-LEVEL MEASURES</text>
+<rect x="750" y="519.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="530.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="530.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">quantity</text>
+<rect x="750" y="538.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="549.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="549.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">item_original_price</text>
+<rect x="750" y="557.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="568.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="568.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">item_sale_price</text>
+<rect x="750" y="576.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="587.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="587.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">item_seller_disc</text>
+<rect x="750" y="595.5" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="762" y="606.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="780" y="606.5" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0F172A" text-anchor="start">item_platform_disc</text>
+<path d="M300 146.5 H340 V250.5 H438" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 140.5 V152.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="140.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<path d="M450 250.5 L438 244.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 250.5 L438 250.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 250.5 L438 256.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="244.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<path d="M300 259.5 H325 V269.5 H438" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 253.5 V265.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="253.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<path d="M450 269.5 L438 263.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 269.5 L438 269.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 269.5 L438 275.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="263.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<path d="M300 335 H312 V212.5 H438" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 329 V341" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="329" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<path d="M450 212.5 L438 206.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 212.5 L438 212.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 212.5 L438 218.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="206.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<path d="M300 395 H345 V587.5 H438" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 389 V401" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="389" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<path d="M450 587.5 L438 581.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 587.5 L438 587.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 587.5 L438 593.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="581.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<path d="M300 470 H318 V231.5 H438" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 464 V476" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="464" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<path d="M450 231.5 L438 225.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 231.5 L438 231.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 231.5 L438 237.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="225.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<path d="M300 520 H330 V606.5 H438" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 514 V526" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="514" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<path d="M450 606.5 L438 600.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 606.5 L438 606.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 606.5 L438 612.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="600.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<path d="M300 624 H362 V568.5 H438" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 618 V630" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="618" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<path d="M450 568.5 L438 562.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 568.5 L438 568.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 568.5 L438 574.5" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="562.5" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<path d="M520 363 V421" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M514 371 H526" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530" y="377" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<path d="M520 433 L514 421" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520 433 L520 421" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520 433 L526 421" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530" y="429" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<rect x="554.0" y="388.0" width="292.0" height="20" rx="10.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="700.025" y="401.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#475569" text-anchor="middle">Multi-Grain Separation  ·  1 : N via order_sk</text>
+<rect x="1200" y="96" width="370" height="102" rx="10" fill="#fff" stroke="#A7F3D0" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M1200 126 V106 a10 10 0 0 1 10 -10 H1560 a10 10 0 0 1 10 10 V126 z" fill="#ECFDF5"/>
+<line x1="1200" y1="126" x2="1570" y2="126" stroke="#A7F3D0"/>
+<text x="1214" y="116" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="start">mart_fee_breakdown</text>
+<rect x="1530.4" y="102" width="27.6" height="18" rx="9.0" fill="#fff" stroke="#A7F3D0" stroke-width="1.1"/>
+<text x="1544.2" y="114.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#065F46" text-anchor="middle">Q1</text>
+<text x="1214" y="148" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Shopee Take Rate: 31.65%</text>
+<text x="1214" y="166" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Escrow vs Fees</text>
+<text x="1214" y="184" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">TikTok fees = NULL</text>
+<rect x="1200" y="208" width="370" height="102" rx="10" fill="#fff" stroke="#A7F3D0" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M1200 238 V218 a10 10 0 0 1 10 -10 H1560 a10 10 0 0 1 10 10 V238 z" fill="#ECFDF5"/>
+<line x1="1200" y1="238" x2="1570" y2="238" stroke="#A7F3D0"/>
+<text x="1214" y="228" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="start">mart_discount_funding</text>
+<rect x="1530.4" y="214" width="27.6" height="18" rx="9.0" fill="#fff" stroke="#A7F3D0" stroke-width="1.1"/>
+<text x="1544.2" y="226.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#065F46" text-anchor="middle">Q2</text>
+<text x="1214" y="260" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Seller vs Platform discount split</text>
+<text x="1214" y="278" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Shopee: 61.6% vs 38.4%</text>
+<text x="1214" y="296" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">TikTok: 52.9% vs 47.1%</text>
+<rect x="1200" y="320" width="370" height="102" rx="10" fill="#fff" stroke="#A7F3D0" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M1200 350 V330 a10 10 0 0 1 10 -10 H1560 a10 10 0 0 1 10 10 V350 z" fill="#ECFDF5"/>
+<line x1="1200" y1="350" x2="1570" y2="350" stroke="#A7F3D0"/>
+<text x="1214" y="340" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="start">mart_sla</text>
+<rect x="1530.4" y="326" width="27.6" height="18" rx="9.0" fill="#fff" stroke="#A7F3D0" stroke-width="1.1"/>
+<text x="1544.2" y="338.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#065F46" text-anchor="middle">Q3</text>
+<text x="1214" y="372" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Ship &amp; Delivery SLA breach rate</text>
+<text x="1214" y="390" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">by channel &amp; carrier</text>
+<rect x="1200" y="432" width="370" height="102" rx="10" fill="#fff" stroke="#A7F3D0" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M1200 462 V442 a10 10 0 0 1 10 -10 H1560 a10 10 0 0 1 10 10 V462 z" fill="#ECFDF5"/>
+<line x1="1200" y1="462" x2="1570" y2="462" stroke="#A7F3D0"/>
+<text x="1214" y="452" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="start">mart_cancel_return</text>
+<rect x="1530.4" y="438" width="27.6" height="18" rx="9.0" fill="#fff" stroke="#A7F3D0" stroke-width="1.1"/>
+<text x="1544.2" y="450.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#065F46" text-anchor="middle">Q4</text>
+<text x="1214" y="484" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Cancel / Return rate</text>
+<text x="1214" y="502" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Top cancellation reasons</text>
+<rect x="1200" y="544" width="370" height="102" rx="10" fill="#fff" stroke="#A7F3D0" stroke-width="1.2" filter="url(#sh)"/>
+<path d="M1200 574 V554 a10 10 0 0 1 10 -10 H1560 a10 10 0 0 1 10 10 V574 z" fill="#ECFDF5"/>
+<line x1="1200" y1="574" x2="1570" y2="574" stroke="#A7F3D0"/>
+<text x="1214" y="564" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="start">mart_data_quality_reconciliation</text>
+<rect x="1530.4" y="550" width="27.6" height="18" rx="9.0" fill="#fff" stroke="#A7F3D0" stroke-width="1.1"/>
+<text x="1544.2" y="562.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#065F46" text-anchor="middle">Q5</text>
+<text x="1214" y="596" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Vertical tie-out: 100% match</text>
+<text x="1214" y="614" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">TikTok price equation: 100%</text>
+<text x="1214" y="632" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#334155" text-anchor="start">Shopee escrow: </text>
+<rect x="1311.2" y="620" width="36.0" height="16" rx="8.0" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1.1"/>
+<text x="1329.17" y="631.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#92400E" text-anchor="middle">WARN</text>
+<path d="M1010 230 H1140 V147" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M1140 147 V595" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M1140 147 H1198" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#at)"/>
+<path d="M1140 259 H1198" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#at)"/>
+<path d="M1140 371 H1198" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#at)"/>
+<path d="M1140 483 H1198" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#at)"/>
+<path d="M1140 595 H1198" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#at)"/>
+<rect x="1024.0" y="220" width="91.1" height="20" rx="10.0" fill="#fff" stroke="#99F6E4" stroke-width="1.1"/>
+<text x="1069.54" y="233.8" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">derived from</text>
+<rect x="30" y="706" width="1540" height="100" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<circle cx="58" cy="732" r="11" fill="#64748B"/>
+<text x="58" y="737" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">i</text>
+<text x="78" y="737" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#334155" text-anchor="start">Multi-Grain Star Schema Decision</text>
+<text x="50" y="760" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#1E293B" text-anchor="start">Separating order-level financials (fct_orders, 104,977 rows) from item-level details (fct_order_items, 127,217 rows) eliminates the Fan-out Trap on multi-item orders.</text>
+<text x="50" y="778" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#1E293B" text-anchor="start">Immutable SHA256 order_sk + 3-day Lookback MERGE safely handles late-arriving updates back to Q4/2025,</text>
+<text x="50" y="796" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#1E293B" text-anchor="start">while keeping TikTok platform fees as NULL (never 0) preserves metric integrity.</text>
+<rect x="30" y="822" width="1000" height="52" rx="10" fill="#fff" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="48" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">Legend</text>
+<rect x="120" y="842" width="24" height="14" rx="4" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+<text x="132" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">PK</text>
+<text x="152" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#334155" text-anchor="start">Primary key</text>
+<rect x="251.28" y="842" width="24" height="14" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+<text x="263.28" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#1D4ED8" text-anchor="middle">FK</text>
+<text x="283.28" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#334155" text-anchor="start">Foreign key</text>
+<rect x="382.56" y="842" width="24" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="394.56" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">Σ</text>
+<text x="414.56" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#334155" text-anchor="start">Measure</text>
+<path d="M487.92 849 H527.9200000000001" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M527.9200000000001 849 L515.9200000000001 843" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M527.9200000000001 849 L515.9200000000001 849" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M527.9200000000001 849 L515.9200000000001 855" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="497.9200000000001" y="843" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">N</text>
+<path d="M497.92 843 V855" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="501.92" y="843" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">1</text>
+<text x="543.9200000000001" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#334155" text-anchor="start">1 : N relationship</text>
+<path d="M688.5600000000001 849 H728.5600000000001" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#at)"/>
+<text x="740.5600000000001" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#334155" text-anchor="start">derived from</text>
+<text x="1570" y="853" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B" text-anchor="end">Grain:  fct_orders = 1 order  ·  fct_order_items = 1 order line item</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphODY4NGRjNy03ZTQyLTQzYjktOGM2OC00NmM2NmU5MWMzNDcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMHUQtwZ0UvvBQh8v/3UP6gAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplM2M3ZTFkYi01ZDZlLTQzYmItOTk2Ny05NmM4ZWJhMTk1YTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNog7aX95ZTvbjS9n9klJ8oDAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggDotdFp2/2JfLwUB7/Igj5c6FYxu2YyDKeB7y5suAzmekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJkzMBZNGRZ+JK73ln+nSYQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGCER2GL/NrWEhAWHbQA5jarInmyv+MwRp/CbW8YtM5AZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GbXPZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE4Njg0ZGM3LTdlNDItNDNiOS04YzY4LTQ2YzY2ZTkxYzM0Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE2MGEzOWQxLTAxNDktNGI2NC04ODM0LTkwNjgzMmFlM2RhN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAOi10Wnb/Yl8vBQHv8iCPlzoVjG7ZjIMp4HvLmy4DOZ6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg7dqoBi1rTC7XpExucD1zZHFWIJfLUEz+t1KIY42cZ/iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggiD1GFKzP8+baQRNRmzfv/U8hLIFsa+aZbHcm1GqUKrx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB3HdFa2rpyYZis9CPcar7SLwyfvZdltHCX58893KM4n7MTkTsQQuldiDVBZ3Atw0Pgw5B7MwbR4zt5NutnfDF8=</c2pa:manifest></metadata></svg>
